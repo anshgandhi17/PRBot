@@ -1,0 +1,8 @@
+# Example Style Guide Snippets
+- Use descriptive, intention-revealing names.
+- Keep functions small; one responsibility each.
+- Validate inputs and handle errors explicitly.
+- Avoid deeply nested conditionals; prefer early returns.
+- Write docstrings for public functions.
+- Prefer pure functions and immutability where it reduces complexity.
+- Add/update tests when behavior changes.

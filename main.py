@@ -1,7 +1,7 @@
 from fastapi import FastAPI, Request
-from handlers.webhook_handler import handle_webhook
+# from handlers.webhook_handler import handle_webhook
 from dotenv import load_dotenv
-
+from handlers.webhook_handler import handle_webhook
 load_dotenv()  # loads .env variables
 
 app = FastAPI()
